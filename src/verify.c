@@ -1,4 +1,5 @@
 #include "verify.h"
+#include <stddef.h>
 #include <math.h>
 
 Matrix * copyMatrix(Matrix *mat) {
