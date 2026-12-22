@@ -1,0 +1,9 @@
+[ 
+  1.000000 2.000000 ; 
+  2.000000 4.000000 ; 
+]
+[ 
+  3.000000 ; 
+  6.000000 ; 
+]
+Blad: macierz osobliwa (dzielenie przez 0) - uklad nie ma jednoznacznego rozwiazania.
