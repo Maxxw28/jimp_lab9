@@ -1,0 +1,4 @@
+# pliki wynikowe kompilacji
+bin/
+*.o
+*.exe

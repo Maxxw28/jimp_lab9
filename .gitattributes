@@ -1,0 +1,2 @@
+# Wymusza konce linii LF takze na Windowsie (inaczej Makefile i testy nie dzialaja na Linuxie)
+* text=auto eol=lf
